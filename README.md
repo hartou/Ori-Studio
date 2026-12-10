@@ -1,11 +1,17 @@
-# Ori Studio for Windows
+# Ori Studio
 
 Ori Studio is a vector design editor for Windows with a built-in AI design
-assistant. This repository only hosts the installer downloads.
+assistant, based on [Inkscape](https://inkscape.org/). This is its public home
+for installer downloads, user-facing documentation, bug reports, and suggestions.
+
+- [Website](https://oristud.io)
+- [Documentation index](docs/README.md)
+- [Report a bug, missing tool, documentation gap, or suggestion](https://github.com/hartou/Ori-Studio/issues/new/choose)
+- [Reporting guide and privacy checklist](CONTRIBUTING.md)
 
 ## Download
 
-Open [Releases](../../releases/latest) and download
+Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
 `OriStudio-<version>-x64.msi`. Each release lists the installer's SHA-256.
 
 Requirements: Windows 10 or 11, 64-bit.
@@ -35,4 +41,14 @@ The result must match the SHA-256 listed on the release.
 
 ## Help
 
+Start with the [documentation index](docs/README.md). For a public report, search
+[existing issues](https://github.com/hartou/Ori-Studio/issues) before choosing a
+template. Do not post credentials, private artwork, or unreviewed session logs.
+
 Questions: [hello@ireti.cloud](mailto:hello@ireti.cloud).
+
+## GPL-covered source
+
+This repository will also host GPL-covered corresponding source. Source
+publication is a separate step; this documentation setup does not add source
+archives. Check each release's notes for source availability for that build.

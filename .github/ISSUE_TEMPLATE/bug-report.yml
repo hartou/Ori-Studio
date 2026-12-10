@@ -1,0 +1,69 @@
+name: Bug report
+description: Report a failure or unexpected behavior in an existing feature.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report and its attachments will be public.
+        Use synthetic data. Do not include keys, private artwork, personal data,
+        full local paths, private code, or unreviewed logs.
+        Read the [reporting guide](https://github.com/hartou/Ori-Studio/blob/main/CONTRIBUTING.md).
+  - type: input
+    id: app-version
+    attributes:
+      label: Ori Studio version
+      description: Include the full version from Help > About, or write "unknown".
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and MCP client
+      description: Include client versions if relevant; omit usernames and machine identifiers.
+      placeholder: Windows version; MCP client and version, or not applicable
+    validations:
+      required: true
+  - type: input
+    id: affected-feature
+    attributes:
+      label: Affected tool or feature
+      placeholder: Tool name or panel name, or unknown
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Describe steps using a synthetic document or invented data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include a safe error code or short redacted excerpt, not a full log.
+    validations:
+      required: true
+  - type: textarea
+    id: recovery
+    attributes:
+      label: Workaround or later outcome
+      description: If an operation timed out, say whether it later completed. Do not blindly retry it.
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before publishing
+      options:
+        - label: I searched existing issues for this problem.
+          required: true
+        - label: I reviewed the full report and any attachments for secrets and private information.
+          required: true
+        - label: I am submitting my own report, or the user explicitly approved this exact public report and any attachments.
+          required: true

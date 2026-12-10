@@ -1,0 +1,59 @@
+name: Documentation or discoverability gap
+description: Report unclear instructions, hidden capabilities, or unhelpful errors.
+title: "[Documentation]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report and its attachments will be public.
+        Share only short redacted excerpts or synthetic examples.
+        Do not include credentials, full local paths, private code, artwork, or raw session logs.
+        Read the [reporting guide](https://github.com/hartou/Ori-Studio/blob/main/CONTRIBUTING.md).
+  - type: input
+    id: app-version
+    attributes:
+      label: Ori Studio version
+      description: Include the full version from Help > About, or write "unknown".
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version, if relevant
+      description: Use "not applicable" or "unknown" when needed.
+  - type: textarea
+    id: location
+    attributes:
+      label: Tool, documentation page, or search
+      description: Identify the tool name, public documentation URL, or search terms you used.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What was missing or misleading?
+      description: For example, an argument requirement, supported attribute, limit, permission, or recovery step.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What information would have helped?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Error code or workaround
+      description: Optional short redacted excerpt or explanation. No full logs or private source.
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before publishing
+      options:
+        - label: I searched existing issues for this documentation gap.
+          required: true
+        - label: I reviewed the full report and any attachments for secrets and private information.
+          required: true
+        - label: I am submitting my own report, or the user explicitly approved this exact public report and any attachments.
+          required: true

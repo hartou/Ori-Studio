@@ -1,0 +1,46 @@
+name: Suggestion
+description: Suggest a product or workflow improvement.
+title: "[Suggestion]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report and its attachments will be public.
+        Use invented examples rather than private artwork or customer information.
+        Do not attach raw session logs or credentials.
+        Read the [reporting guide](https://github.com/hartou/Ori-Studio/blob/main/CONTRIBUTING.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Explain the user need with a synthetic example.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Proposed improvement
+      description: Describe the desired behavior and benefit.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or current workaround
+      description: Explain why an existing approach is insufficient, if known.
+  - type: input
+    id: version-context
+    attributes:
+      label: Version context, if relevant
+      description: Ori Studio version and MCP client version, or "unknown".
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before publishing
+      options:
+        - label: I searched existing issues for this suggestion.
+          required: true
+        - label: I reviewed the full report and any attachments for secrets and private information.
+          required: true
+        - label: I am submitting my own report, or the user explicitly approved this exact public report and any attachments.
+          required: true

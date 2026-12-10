@@ -1,0 +1,62 @@
+name: Missing tool
+description: Describe a task that appears to need an unavailable capability.
+title: "[Missing tool]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report and its attachments will be public.
+        Describe the task with synthetic data, not private artwork or customer details.
+        A permission restriction is not automatically a missing tool.
+        Read the [reporting guide](https://github.com/hartou/Ori-Studio/blob/main/CONTRIBUTING.md).
+  - type: input
+    id: app-version
+    attributes:
+      label: Ori Studio version
+      description: Include the full version from Help > About, or write "unknown".
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version
+      description: Use "not applicable" or "unknown" when needed.
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: What task were you trying to complete?
+      description: Describe the desired outcome without private content.
+    validations:
+      required: true
+  - type: textarea
+    id: searched
+    attributes:
+      label: What did you look for or try?
+      description: List relevant tool names, documentation links, and searches. Omit raw arguments and full logs.
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: What capability appears to be missing?
+      description: Explain what the available tools could not do. Say if you are unsure.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround and impact
+      description: Explain any manual workaround and its limitations. Do not bypass permissions.
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before publishing
+      options:
+        - label: I searched existing issues for this capability.
+          required: true
+        - label: I reviewed the full report and any attachments for secrets and private information.
+          required: true
+        - label: I am submitting my own report, or the user explicitly approved this exact public report and any attachments.
+          required: true

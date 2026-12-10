@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation and reporting guide
+    url: https://github.com/hartou/Ori-Studio/blob/main/docs/README.md
+    about: Read the documentation index and public-report privacy guidance before submitting.
+  - name: Ori Studio website
+    url: https://oristud.io
+    about: Product information and contact options for private or account-related matters.
