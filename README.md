@@ -47,7 +47,7 @@ Start with the [documentation index](docs/README.md). For a public report, searc
 [existing issues](https://github.com/hartou/Ori-Studio/issues) before choosing a
 template. Do not post credentials, private artwork, or unreviewed session logs.
 
-Questions: [hello@ireti.cloud](mailto:hello@ireti.cloud).
+Questions or private support: [use the contact form](https://oristud.io/contact).
 
 ## GPL-covered source
 
