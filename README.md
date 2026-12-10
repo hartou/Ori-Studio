@@ -6,6 +6,8 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 
 - [Website](https://oristud.io)
 - [Documentation index](docs/README.md)
+- [Examples in English and French](examples/README.md)
+- [Long-form FAQ](faq/README.md)
 - [Report a bug, missing tool, documentation gap, or suggestion](https://github.com/hartou/Ori-Studio/issues/new/choose)
 - [Reporting guide and privacy checklist](CONTRIBUTING.md)
 

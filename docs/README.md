@@ -11,6 +11,10 @@ Public guidance for Ori Studio users and agents helping them.
   and their release-specific notes.
 - [GPL-covered source](../README.md#gpl-covered-source): current publication
   status and where to check availability for a build.
+- [Examples in English and French](../examples/README.md): the structure for
+  publishing approved prompts, outcome records, and output files.
+- [Long-form FAQ in English and French](../faq/README.md): explanations of
+  versions, examples, verification, privacy, and reporting.
 
 ## Report a problem or suggest an improvement
 

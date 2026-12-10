@@ -71,3 +71,14 @@ For account matters or sensitive reports, use the contact options on
 If there is no authorized GitHub connection, leave a draft for the user to
 review and submit themselves. These instructions do not implement automatic
 reporting, telemetry, or any MCP documentation-discovery feature.
+
+## Contributing examples and FAQs
+
+Follow the [examples guide](examples/README.md) to keep each public prompt,
+outcome record, and output together. Start with the English or French template;
+do not present an unrun template or an expected result as a verified example.
+Use synthetic inputs and review every file before publication.
+
+Use the [long-form FAQ](faq/README.md) for explanatory answers rather than
+example deliverables. Keep translated answers aligned, identify version-specific
+behavior, and distinguish existing features from planned work.
