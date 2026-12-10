@@ -13,6 +13,10 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 
 ## Download
 
+Current tester release:
+[v0.4.0-beta.5](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.5)
+([release notes](CHANGELOG.md)).
+
 Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
 `OriStudio-<version>-x64.msi`. Each release lists the installer's SHA-256.
 
@@ -51,6 +55,7 @@ Questions or private support: [use the contact form](https://oristud.io/contact)
 
 ## GPL-covered source
 
-This repository will also host GPL-covered corresponding source. Source
-publication is a separate step; this documentation setup does not add source
-archives. Check each release's notes for source availability for that build.
+The release assets include GPL-covered corresponding-source archives for
+the matching builds; check each release's notes. Editable Python sidecar
+sources are included in the MSI. GitHub's automatic repository source
+downloads contain these public documents, not the complete editor source.
