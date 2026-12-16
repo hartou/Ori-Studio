@@ -14,7 +14,7 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 ## Download
 
 Current tester release:
-[v0.4.0-beta.5](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.5)
+[v0.4.0-beta.7](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.7)
 ([release notes](CHANGELOG.md)).
 
 Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
@@ -24,13 +24,13 @@ Requirements: Windows 10 or 11, 64-bit.
 
 ## Install
 
-1. Double-click the `.msi`. No administrator rights are needed; Ori Studio
+1. This tester installer is unsigned. Check the SHA-256 below before opening
+   it. If Windows blocks installation, contact the tester coordinator.
+2. Double-click the `.msi`. No administrator rights are needed; Ori Studio
    installs for your user account only.
-2. The installer is not code-signed yet, so Windows SmartScreen may show
-   "Windows protected your PC". Choose **More info**, then **Run anyway**.
 3. Start **Ori Studio** from the Desktop or the Start menu.
 
-Optional: check the download before installing (PowerShell):
+Check the download before installing (PowerShell):
 
 ```powershell
 Get-FileHash .\OriStudio-<version>-x64.msi -Algorithm SHA256
@@ -41,6 +41,9 @@ The result must match the SHA-256 listed on the release.
 ## Update and uninstall
 
 - Installing a newer `.msi` upgrades Ori Studio in place.
+- Beta.7 checks GitHub for update notices without needing the tester AI service.
+  Installation remains manual. For external agents, open **Help > Enable MCP
+  Server** and review the [release notes](CHANGELOG.md) before granting access.
 - Uninstall from **Settings > Apps > Installed apps > Ori Studio**. Your
   settings and saved subscription key stay on your computer, so a later
   reinstall picks them up.

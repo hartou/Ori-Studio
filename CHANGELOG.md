@@ -1,5 +1,41 @@
 # Changelog
 
+## v0.4.0-beta.7 - 2026-12-16
+
+Windows x64 tester prerelease based on Inkscape 1.4.4, build `218-9d04722`.
+This MSI is **unsigned**. Save your work and close Studio before upgrading.
+Beta.6 was not published. Earlier versions can upgrade using the MSI below.
+
+### What's new
+
+- **Help > Enable MCP Server** opens Studio Connect. Click the status beside
+  Update to manage clients or disable the server for this session. **MCP Ready**
+  means waiting; **MCP Connected** means an updated client completed the
+  protocol handshake. Older connectors may not report their status.
+- **Manage clients** offers a local Claude Desktop bundle, VS Code and
+  Insiders prompts, and experimental Codex CLI registration. No client is
+  registered automatically. Real-client compatibility testing is ongoing.
+- Registering through Connect does not share artwork. Authorize the active
+  document separately. Previews, repeated live edits and new SVG copies are
+  optional. Revoke access from the same menu. Older manual registrations
+  retain their own access policy. External agents may send data to their providers.
+- **Update** checks public GitHub release information and opens the download
+  in your browser. Automatic installation is not enabled for unsigned builds.
+- The built-in AI service still requires existing tester access. Personal
+  provider keys and personal-key dictation are not supported in this build.
+
+### Downloads and source
+
+Download [the installer, checksum and matching GPL source](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.7).
+Check the SHA-256 of `OriStudio-0.4.0-beta.7-x64.msi` before installation:
+
+`631ddf925226037cde048c1ff57134c2c46c5f65efb5a96286eda7cef2024f81`
+
+Use `OriStudio-0.4.0-beta.7-corresponding-source.zip` for the editor,
+launcher and build inputs. Editable Python sources are included in the MSI.
+GitHub's automatic source downloads contain the documentation repository.
+Installed upgrades and real client approvals have not been validated for this beta.
+
 ## v0.4.0-beta.5 - 2026-12-09
 
 Windows x64 tester prerelease, based on Inkscape 1.4.4.
