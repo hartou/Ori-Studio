@@ -14,7 +14,7 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 ## Download
 
 Current tester release:
-[v0.4.0-beta.10](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.10)
+[v0.4.0-beta.11](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.11)
 ([release notes](CHANGELOG.md)).
 
 Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
@@ -41,7 +41,7 @@ The result must match the SHA-256 listed on the release.
 ## Update and uninstall
 
 - Installing a newer `.msi` upgrades Ori Studio in place.
-- Beta.10 checks GitHub OCI channels (with public Releases fallback) for update
+- Beta.11 checks GitHub OCI channels (with public Releases fallback) for update
   notices. Installation remains manual. For external agents, open **Help >
   Enable MCP** (the Ori Studio Connect window) and review the
   [release notes](CHANGELOG.md) before granting access.
