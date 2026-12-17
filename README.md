@@ -14,7 +14,7 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 ## Download
 
 Current tester release:
-[v0.4.0-beta.7](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.7)
+[v0.4.0-beta.9](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.9)
 ([release notes](CHANGELOG.md)).
 
 Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
@@ -41,9 +41,10 @@ The result must match the SHA-256 listed on the release.
 ## Update and uninstall
 
 - Installing a newer `.msi` upgrades Ori Studio in place.
-- Beta.7 checks GitHub for update notices without needing the tester AI service.
-  Installation remains manual. For external agents, open **Help > Enable MCP
-  Server** and review the [release notes](CHANGELOG.md) before granting access.
+- Beta.9 checks GitHub OCI channels (with public Releases fallback) for update
+  notices. Installation remains manual. For external agents, open **Account >
+  Enable MCP** or **Help > Enable MCP** and review the
+  [release notes](CHANGELOG.md) before granting access.
 - Uninstall from **Settings > Apps > Installed apps > Ori Studio**. Your
   settings and saved subscription key stay on your computer, so a later
   reinstall picks them up.

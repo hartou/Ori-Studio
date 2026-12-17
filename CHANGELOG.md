@@ -1,5 +1,50 @@
 # Changelog
 
+## v0.4.0-beta.9 - 2026-12-16
+
+Windows x64 tester prerelease based on Inkscape 1.4.4, build `253-9f33364`.
+This MSI is **unsigned**. Save your work and close Studio before upgrading.
+Beta.8 was an internal test build and was not published. Earlier versions can
+upgrade in place using the MSI below.
+
+### What's new
+
+- **Streamlined Account & automatic activation.** **Activate product key**
+  verifies the key with the Ori service immediately after consent and updates
+  Account automatically without requiring a manual Refresh. Raw product keys
+  stay OS-encrypted outside the editor.
+- **Clear account status and next actions.** Replaces ambiguous unverified
+  labels with exact states: **No active plan**, **Studio MCP — Active**,
+  **Studio Full — Active**, **Subscription expired — Renew**, **Invalid product
+  key**, and **Unable to reach server — Retry** (with actionable Renew and
+  Retry controls). MCP-only accounts hide misleading token counters, and
+  purchased Ori AI credits are shown separately from subscription status.
+- **Unified plan chooser & keyed credit top-ups.** **Buy a plan** offers
+  Studio MCP (15-day paid starter or monthly) and Studio Full (Monthly or
+  Annual) in USD or nominal EUR via hosted Stripe Checkout, with automatic
+  email key delivery. **Buy more credits** opens directly when Ori AI credits
+  run out (requires an existing product key; no AI subscription needed; does
+  not grant MCP access).
+- **Explicit MCP enablement & strict validity.** Account offers **Enable MCP**
+  after a qualifying activation, then **Connect your agent** once **MCP Ready**.
+  MCP access verifies subscription validity at connection and stops at expiry
+  even offline; registration alone grants no artwork access.
+- **Production Ori service & GitHub OCI updates.** Uses the production Ori
+  service at `https://ori.ireti.cloud/api` and checks public GitHub OCI
+  preview updates (`ghcr.io/hartou/ori-studio-updates:preview`) with public
+  Releases fallback. Personal provider keys remain disabled in packaged builds.
+
+### Downloads and source
+
+Download [the installer, checksum and matching GPL source](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.9).
+Check the SHA-256 of `OriStudio-0.4.0-beta.9-x64.msi` before installation:
+
+`4343f1da61803a6384603581e91261e9e1c185b3e144955f2b811af92e44626c`
+
+Use `OriStudio-0.4.0-beta.9-corresponding-source.zip` for the editor,
+launcher and build inputs. Editable Python sources are included in the MSI.
+GitHub's automatic source downloads contain the documentation repository.
+
 ## v0.4.0-beta.7 - 2026-12-16
 
 Windows x64 tester prerelease based on Inkscape 1.4.4, build `218-9d04722`.
