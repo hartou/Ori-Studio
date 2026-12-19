@@ -14,7 +14,7 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 ## Download
 
 Current tester release:
-[v0.4.0-beta.12](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.12)
+[v0.4.0-beta.13](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.13)
 ([release notes](CHANGELOG.md)).
 
 Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
@@ -41,8 +41,10 @@ The result must match the SHA-256 listed on the release.
 
 ## Update and uninstall
 
-- Installing a newer `.msi` upgrades Ori Studio in place.
-- Beta.12 checks GitHub OCI channels (with public Releases fallback) for update
+- Save your work and close Ori Studio and connected agent apps before
+  upgrading in place. If the installer reports that Studio's Python runtime
+  is in use, close those apps and run the `.msi` again.
+- Beta.13 checks GitHub OCI channels (with public Releases fallback) for update
   notices. Installation remains manual. For external agents, open **Help >
   Enable MCP** (the Ori Studio Connect window) and review the
   [release notes](CHANGELOG.md) before granting access.
