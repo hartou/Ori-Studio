@@ -14,7 +14,7 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 ## Download
 
 Current tester release:
-[v0.4.0-beta.11](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.11)
+[v0.4.0-beta.12](https://github.com/hartou/Ori-Studio/releases/tag/v0.4.0-beta.12)
 ([release notes](CHANGELOG.md)).
 
 Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
@@ -24,8 +24,9 @@ Requirements: Windows 10 or 11, 64-bit.
 
 ## Install
 
-1. This tester installer is unsigned. Check the SHA-256 below before opening
-   it. If Windows blocks installation, contact the tester coordinator.
+1. From beta.12 the installer is signed by **Ireti Technologies, Inc.** Check
+   the SHA-256 below before opening it. If SmartScreen warns, choose
+   **More info** and confirm that publisher before running it.
 2. Double-click the `.msi`. No administrator rights are needed; Ori Studio
    installs for your user account only.
 3. Start **Ori Studio** from the Desktop or the Start menu.
@@ -41,7 +42,7 @@ The result must match the SHA-256 listed on the release.
 ## Update and uninstall
 
 - Installing a newer `.msi` upgrades Ori Studio in place.
-- Beta.11 checks GitHub OCI channels (with public Releases fallback) for update
+- Beta.12 checks GitHub OCI channels (with public Releases fallback) for update
   notices. Installation remains manual. For external agents, open **Help >
   Enable MCP** (the Ori Studio Connect window) and review the
   [release notes](CHANGELOG.md) before granting access.
