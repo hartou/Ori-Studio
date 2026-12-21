@@ -14,8 +14,8 @@ for installer downloads, user-facing documentation, bug reports, and suggestions
 ## Download
 
 Current tester release:
-[v0.5.0-beta.1](https://github.com/hartou/Ori-Studio/releases/tag/v0.5.0-beta.1)
-([release notes](CHANGELOG.md)), the last beta before Ori Studio 0.6.0.
+[v0.5.0-beta.2](https://github.com/hartou/Ori-Studio/releases/tag/v0.5.0-beta.2)
+([release notes](CHANGELOG.md)), in the last beta series before Ori Studio 0.6.0.
 
 Open [Releases](https://github.com/hartou/Ori-Studio/releases) and download
 `OriStudio-<version>-x64.msi`. Each release lists the installer's SHA-256.
