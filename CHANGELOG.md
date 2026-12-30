@@ -2,6 +2,7 @@
 
 Full per-version release notes are hosted on [GitHub Releases](https://github.com/hartou/Ori-Studio/releases).
 
+- [v0.5.0-beta.5](https://github.com/hartou/Ori-Studio/releases/tag/v0.5.0-beta.5) — 2026-12-29
 - [v0.5.0-beta.4](https://github.com/hartou/Ori-Studio/releases/tag/v0.5.0-beta.4) — 2026-12-28
 - [v0.5.0-beta.3](https://github.com/hartou/Ori-Studio/releases/tag/v0.5.0-beta.3) — 2026-12-24
 - [v0.5.0-beta.2](https://github.com/hartou/Ori-Studio/releases/tag/v0.5.0-beta.2) — 2026-12-20
